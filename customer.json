@@ -1,0 +1,24 @@
+{
+    "customer_id": 101,
+    "customer_name": "Arun",
+    "account_type": "Savings",
+    "balance": 85000,
+    "active": true,
+    "transactions": [
+        {
+            "ID": 1001,
+            "amount": 25000,
+            "status": "SUCCESS"
+        },
+        {
+            "ID": 1002,
+            "amount": 15000,
+            "status": "FAILED"
+        },
+        {
+            "ID": 1003,
+            "amount": 45000,
+            "status": "SUCCESS"
+        }
+    ]
+}
