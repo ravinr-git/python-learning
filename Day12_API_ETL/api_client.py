@@ -33,7 +33,7 @@ def fetch_page(user_id,page_number,limit):
 try:
     all_records = []
     page_number = 1
-    total_pages = 0
+    total_non_empty_pages = 0
     start_time = time.perf_counter()
     print("Processing start time:",start_time)
     logging.info("API extraction started at:%s",start_time)
