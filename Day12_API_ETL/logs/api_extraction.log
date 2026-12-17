@@ -1,0 +1,16 @@
+2026-12-17 20:22:18,033 - INFO - Fetching page 1
+2026-12-17 20:22:18,520 - INFO - Page 1 returned 3 records
+2026-12-17 20:22:18,521 - INFO - Fetching page 2
+2026-12-17 20:22:18,811 - INFO - Page 2 returned 3 records
+2026-12-17 20:22:18,812 - INFO - Fetching page 3
+2026-12-17 20:22:19,186 - INFO - Page 3 returned 3 records
+2026-12-17 20:22:19,187 - INFO - Fetching page 4
+2026-12-17 20:22:19,657 - INFO - Page 4 returned 1 records
+2026-12-17 20:22:19,659 - INFO - Fetching page 5
+2026-12-17 20:22:20,087 - INFO - Page 5 returned 0 records
+2026-12-17 20:22:20,088 - INFO - No more records available. Stopping pagination.
+2026-12-17 20:22:20,088 - INFO - The Average records per page is 2.5
+2026-12-17 20:22:20,088 - INFO - Extraction duration: 2.05 seconds
+2026-12-17 20:22:20,088 - INFO - Total records extracted: 10
+2026-12-17 20:22:20,088 - INFO - Total pages fetched: 4
+2026-12-17 20:22:20,088 - INFO - API extraction completed successfully
