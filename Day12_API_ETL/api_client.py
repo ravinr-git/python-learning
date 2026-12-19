@@ -1,9 +1,32 @@
 import requests
 import logging
 import time
+import argparse
+import sys
+
+parser = argparse.ArgumentParser()
+parser.add_argument(
+    '--user-id',
+    type=int,
+    default=1,
+    help="User ID for processing"
+)
+parser.add_argument(
+    '--page-size',
+    type=int,
+    default=3,
+    help="To specify maximum records in a page"
+)
+args = parser.parse_args()
+user_id = args.user_id
+page_size = args.page_size
+
+if page_size <=0:
+    print("\nThe page size should be greater than 0")
+    sys.exit(1)
 
 logging.basicConfig(
-    filename="DAY12_API_ETL/logs/api_extraction.log",
+    filename="logs/api_extraction.log",
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s"
 )
@@ -38,7 +61,7 @@ try:
     print("Processing start time:",start_time)
     logging.info("API extraction started at:%s",start_time)
     while True:
-        page_data = fetch_page(1, page_number, 3)
+        page_data = fetch_page(user_id, page_number, page_size)
         if not page_data:
             logging.info("No more records available. Stopping pagination.")
             break

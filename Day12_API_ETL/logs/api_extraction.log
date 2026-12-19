@@ -16,3 +16,53 @@
 2026-12-17 20:37:50,185 - INFO - Total records extracted: 10
 2026-12-17 20:37:50,185 - INFO - Total pages fetched: 4
 2026-12-17 20:37:50,185 - INFO - API extraction completed successfully
+2026-12-18 11:10:45,489 - INFO - API extraction started at:11308.480950375
+2026-12-18 11:10:45,489 - INFO - Fetching page 1
+2026-12-18 11:10:46,352 - INFO - Page 1 returned 5 records
+2026-12-18 11:10:46,354 - INFO - Fetching page 2
+2026-12-18 11:10:47,044 - INFO - Page 2 returned 5 records
+2026-12-18 11:10:47,046 - INFO - Fetching page 3
+2026-12-18 11:10:47,704 - INFO - Page 3 returned 0 records
+2026-12-18 11:10:47,705 - INFO - No more records available. Stopping pagination.
+2026-12-18 11:10:47,705 - INFO - API extraction completed successfully at:11310.697459666
+2026-12-18 11:10:47,705 - INFO - The Average records per page is 5.0
+2026-12-18 11:10:47,705 - INFO - Extraction duration: 2.22 seconds
+2026-12-18 11:10:47,705 - INFO - Total records extracted: 10
+2026-12-18 11:10:47,706 - INFO - Total pages fetched: 2
+2026-12-18 11:10:47,706 - INFO - API extraction completed successfully
+2026-12-18 11:16:15,987 - INFO - API extraction started at:11638.98002175
+2026-12-18 11:16:15,987 - INFO - Fetching page 1
+2026-12-18 11:16:16,744 - INFO - Page 1 returned 10 records
+2026-12-18 11:16:16,746 - INFO - Fetching page 2
+2026-12-18 11:16:17,339 - INFO - Page 2 returned 0 records
+2026-12-18 11:16:17,341 - INFO - No more records available. Stopping pagination.
+2026-12-18 11:16:17,341 - INFO - API extraction completed successfully at:11640.333859083
+2026-12-18 11:16:17,341 - INFO - The Average records per page is 10.0
+2026-12-18 11:16:17,341 - INFO - Extraction duration: 1.35 seconds
+2026-12-18 11:16:17,341 - INFO - Total records extracted: 10
+2026-12-18 11:16:17,341 - INFO - Total pages fetched: 1
+2026-12-18 11:16:17,341 - INFO - API extraction completed successfully
+2026-12-18 11:19:43,887 - INFO - API extraction started at:11846.880612791
+2026-12-18 11:19:43,888 - INFO - Fetching page 1
+2026-12-18 11:19:44,280 - INFO - Page 1 returned 10 records
+2026-12-18 11:19:44,282 - INFO - Fetching page 2
+2026-12-18 11:19:44,697 - INFO - Page 2 returned 0 records
+2026-12-18 11:19:44,698 - INFO - No more records available. Stopping pagination.
+2026-12-18 11:19:44,698 - INFO - API extraction completed successfully at:11847.691010291
+2026-12-18 11:19:44,698 - INFO - The Average records per page is 10.0
+2026-12-18 11:19:44,698 - INFO - Extraction duration: 0.81 seconds
+2026-12-18 11:19:44,698 - INFO - Total records extracted: 10
+2026-12-18 11:19:44,698 - INFO - Total pages fetched: 1
+2026-12-18 11:19:44,698 - INFO - API extraction completed successfully
+2026-12-18 11:20:13,229 - INFO - API extraction started at:11876.222473458
+2026-12-18 11:20:13,230 - INFO - Fetching page 1
+2026-12-18 11:20:13,627 - INFO - Page 1 returned 10 records
+2026-12-18 11:20:13,629 - INFO - Fetching page 2
+2026-12-18 11:20:14,072 - INFO - Page 2 returned 0 records
+2026-12-18 11:20:14,072 - INFO - No more records available. Stopping pagination.
+2026-12-18 11:20:14,072 - INFO - API extraction completed successfully at:11877.065821166
+2026-12-18 11:20:14,072 - INFO - The Average records per page is 10.0
+2026-12-18 11:20:14,072 - INFO - Extraction duration: 0.84 seconds
+2026-12-18 11:20:14,073 - INFO - Total records extracted: 10
+2026-12-18 11:20:14,073 - INFO - Total pages fetched: 1
+2026-12-18 11:20:14,073 - INFO - API extraction completed successfully

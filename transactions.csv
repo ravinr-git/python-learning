@@ -1,6 +1,6 @@
-id,customer,amount,status
+transaction_id,customer,amount,status
 101,Arun,25000,SUCCESS
-102,Meera,45000,FAILED
-103,John,60000,SUCCESS
-104,Priya,95000,SUCCESS
-105,Rahul,15000,FAILED
+102,Meera,45000,SUCCESS
+103,John,15000,FAILED
+104,Priya,60000,SUCCESS
+105,Sam,35000,PENDING
